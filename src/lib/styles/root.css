@@ -1,0 +1,64 @@
+@font-face {
+	font-family: pretendard;
+	src: url('../assets/fonts/PretendardVariable.woff2') format('woff2');
+	font-weight: 100 900;
+}
+
+:root {
+	/* text */
+	--font-sans: pretendard, system-ui, -apple-system, Roboto, sans-serif;
+
+	--font-bold: 700;
+	--font-semi: 500;
+	--font-regu: 400;
+
+	--font-48: 3rem;
+	--font-32: 2rem;
+	--font-24: 1.5rem;
+	--font-16: 1rem;
+	--font-12: 0.75rem;
+	--font-08: 0.5rem;
+
+	--font-text: 1.5;
+	--font-component: 1;
+
+	/* color */
+	--primary: #236fea;
+	--secondary: #293132;
+	--danger: #d00000;
+
+	--white: #ffffff;
+	--black: #000000;
+
+	--gray-font: #555555;
+	--gray-border: #dddddd;
+	--gray-background: #f1f1f1;
+
+	--transparent: #00000000;
+
+	/* border */
+	--border: 1px solid var(--gray-border);
+	--border-none: 1px solid var(--transparent);
+	--border2: 2px solid var(--gray-border);
+	--border2-none: 2px solid var(--transparent);
+
+	--radius-4: 4px;
+	--radius-8: 8px;
+	--radius-r: 50%;
+
+	/* spacing */
+	--space-08: 0.5rem;
+	--space-12: 0.75rem;
+	--space-16: 1rem;
+	--space-24: 1.5rem;
+	--space-32: 2rem;
+	--space-48: 3rem;
+
+	/* width */
+	--width-full: 100%;
+	--width-half: 50%;
+	--width-fit: fit-content;
+	--width-desktop: 1440px;
+	--width-tablet: 1080px;
+	--width-mobile: 786px;
+}

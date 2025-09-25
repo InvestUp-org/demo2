@@ -1,0 +1,80 @@
+*,
+*::after,
+*::before {
+	margin: 0;
+	padding: 0;
+	border: none;
+	outline: none;
+	background: none;
+	list-style-type: none;
+	text-decoration: none;
+	color: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	font-family: var(--font-sans);
+	line-height: var(--font-component);
+	box-sizing: border-box;
+	flex: none;
+	transform: none;
+	perspective: none;
+	filter: none;
+	word-break: keep-all;
+}
+
+html,
+body,
+#app {
+	width: 100%;
+	background-color: var(--white-0);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+i,
+span,
+strong {
+	line-height: var(--font-text);
+}
+
+strong {
+	font-weight: var(--font-bold);
+}
+
+hr {
+	border: var(--border);
+}
+
+a,
+button,
+input[type='submit'] {
+	cursor: pointer;
+}
+
+.container {
+	max-width: var(--width-desktop);
+	width: var(--width-full);
+	margin: 0 auto;
+}
+
+@media screen and (min-width: 1440px) {
+	.container {
+		max-width: var(--width-desktop);
+	}
+}
+
+@media screen and (max-width: 1440px) and (min-width: 1080px) {
+	.container {
+		max-width: var(--width-tablet);
+	}
+}
+
+@media screen and (max-width: 1080px) {
+	.container {
+		max-width: var(--width-mobile);
+	}
+}
